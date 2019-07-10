@@ -1,4 +1,4 @@
-#Summary
+# #Summary
 GitHub allows you to create, track, and approve changes to a repository of files. You also have the ability to switch between previous versions as needed. Usually, these repositories contain computer code, but they can be any type of file. Here you will learn to create a new repository inside GitHub.
 
 #Steps
